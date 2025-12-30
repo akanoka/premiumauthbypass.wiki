@@ -16,7 +16,7 @@ This design ensures that each action is directly linked to the player’s identi
 
 ---
 
-## ✅ `/premiumbypass accept`
+## ✅ `/premium accept`
 
 ### Purpose
 
