@@ -121,7 +121,4 @@ It **enhances AuthMe intelligently**, offering a solution that is:
 
 It is designed for both administrators seeking control and premium players who want a smooth, hassle-free experience.
 
----
 
-Welcome to the **PremiumAuthBypass wiki**.  
-Following pages will cover detailed functionality, commands, security, installation, and configuration.
